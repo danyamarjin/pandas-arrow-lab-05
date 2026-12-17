@@ -1,0 +1,98 @@
+city      object
+group     object
+status    object
+dtype: object
+Глубокая память: 183.42 МиБ
+city      string[pyarrow]
+group     string[pyarrow]
+status    string[pyarrow]
+dtype: object
+Глубокая память: 27.34 МиБ
+1. object: 0.0749 с
+1. Arrow: 0.0391 с
+city
+Казань    332652
+Москва    333663
+Тула      333685
+dtype: int64
+0       1
+1    <NA>
+2       3
+dtype: int64[pyarrow]
+string[pyarrow] ArrowDtype bool[pyarrow]
+string[pyarrow] StringDtype boolean
+n     int64[pyarrow]
+s    string[pyarrow]
+dtype: object
+id               float64
+name              object
+stamp     datetime64[us]
+active            object
+dtype: object
+Глубокая память: 0.00 МиБ
+id                int64[pyarrow]
+name             string[pyarrow]
+stamp     timestamp[us][pyarrow]
+active             bool[pyarrow]
+dtype: object
+Глубокая память: 0.00 МиБ
+id               int64
+category        object
+description     object
+value          float64
+dtype: object
+Глубокая память: 27.12 МиБ
+id              int64[pyarrow]
+category       string[pyarrow]
+description    string[pyarrow]
+value          double[pyarrow]
+dtype: object
+Глубокая память: 10.47 МиБ
+id: int64
+category: string
+description: string
+value: double
+-- schema metadata --
+pandas: '{"index_columns": [], "column_indexes": [], "columns": [{"name":' + 578 200000
+75054
+  category  value_mean
+0        A    0.803474
+1        B    0.800791
+2        C    0.795503
+category      string[pyarrow]
+value_mean    double[pyarrow]
+dtype: object
+Фрагментов до и после отбора региона: 8 2
+Строк pandas и Arrow: 37564 37564
+Число партиций: 20 Задач в графе: 124
+7. pandas: 0.1361 с
+7. Dask: 0.5330 с
+9. pandas NumPy: 0.1521 с
+9. pandas Arrow: 0.1697 с
+9. Dask Arrow: 0.2148 с
+group_id
+0     939699019
+1     934336840
+2     937580582
+3     936377519
+4     936113193
+5     940998784
+6     934787164
+7     936942842
+8     941379707
+9     936086965
+10    937604802
+11    936908640
+12    934826574
+13    933829299
+14    933780557
+15    933974779
+16    939734742
+17    935519444
+18    937712431
+19    941462276
+Name: amount, dtype: int64
+8. pandas: 0.1228 с
+8. modin.pandas: 0.7938 с
+Объём значений, бюджет входа, самый большой блок (байт): 120000000 16777216 6093750
+Суммы всех групп совпали.
